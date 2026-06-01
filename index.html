@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pravallika Kundum | Portfolio</title>
+    <meta name="description" content="Personal portfolio of Pravallika Kundum, AI & Data Analytics Enthusiast, Full Stack Developer.">
+    <!-- Google Fonts: Poppins -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="dark-mode"> <!-- Default to dark mode for premium feel -->
+    <!-- Loading Screen -->
+    <div id="loader">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- Canvas for Particle Background -->
+    <canvas id="particles-canvas"></canvas>
+
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Navigation -->
+    <header id="header">
+        <nav class="navbar">
+            <a href="#" class="logo">Pravallika.<span>K</span></a>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#achievements">Achievements</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-controls">
+                <button id="theme-toggle" aria-label="Toggle Theme"><i class="fas fa-sun"></i></button>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-content reveal">
+                <h4>Hello, I'm</h4>
+                <h1 class="glitch" data-text="Pravallika Kundum">Pravallika Kundum</h1>
+                <h3 class="typing-container">
+                    <span class="typing-text"></span><span class="cursor-blink">|</span>
+                </h3>
+                <p>Passionate Information Technology student specializing in AI, Data Analytics, Full-Stack Development, and Intelligent Automation.</p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">View Projects</a>
+                    <a href="assets/Pravallika_Resume.pdf" class="btn btn-secondary" download>Download Resume <i class="fas fa-download"></i></a>
+                    <a href="#contact" class="btn btn-outline">Contact Me</a>
+                </div>
+                <div class="social-icons">
+                    <a href="https://linkedin.com/" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://github.com/VALLI-0114" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="https://leetcode.com/" target="_blank"><i class="fas fa-code"></i></a>
+                    <a href="mailto:email@example.com"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+            <div class="hero-image reveal">
+                <div class="image-wrapper glass-panel">
+                    <!-- Placeholder for profile image -->
+                    <div class="placeholder-img"><i class="fas fa-user-astronaut"></i></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about section-padding">
+            <h2 class="section-title reveal">About <span>Me</span></h2>
+            <div class="about-content grid-2 reveal">
+                <div class="about-text glass-panel">
+                    <h3>Information Technology Undergraduate</h3>
+                    <p>I am a highly motivated IT undergraduate at JNTU-GV (2023–2027) with a CGPA of 8.0. My academic journey is fueled by a deep passion for Artificial Intelligence, Machine Learning, Data Science, and Full Stack Development.</p>
+                    <p>I thrive on solving complex problems and building intelligent systems that automate and improve everyday processes. Beyond academics, I actively engage in leadership roles, currently serving as the Deputy Secretary of the ACM Student Chapter and Vice President & Technical Lead of the Dev Squad Club.</p>
+                    <div class="about-info">
+                        <div class="info-item"><span>Education:</span> JNTU-GV</div>
+                        <div class="info-item"><span>Degree:</span> B.Tech in IT</div>
+                        <div class="info-item"><span>Interests:</span> AI, Automation, Web Dev</div>
+                    </div>
+                </div>
+                <div class="about-stats glass-panel">
+                    <div class="stat-box">
+                        <h3 class="counter" data-target="8">0</h3>
+                        <p>CGPA</p>
+                    </div>
+                    <div class="stat-box">
+                        <h3 class="counter" data-target="15">0</h3><span>+</span>
+                        <p>Projects Completed</p>
+                    </div>
+                    <div class="stat-box">
+                        <h3 class="counter" data-target="2">0</h3>
+                        <p>Leadership Roles</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills section-padding">
+            <h2 class="section-title reveal">Technical <span>Skills</span></h2>
+            <div class="skills-container reveal">
+                <div class="skill-category glass-panel">
+                    <h3><i class="fas fa-code"></i> Programming Languages</h3>
+                    <div class="skill-list">
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">C</span>
+                        <span class="skill-tag">C++</span>
+                        <span class="skill-tag">R</span>
+                        <span class="skill-tag">JavaScript</span>
+                    </div>
+                </div>
+                <div class="skill-category glass-panel">
+                    <h3><i class="fas fa-layer-group"></i> Frameworks</h3>
+                    <div class="skill-list">
+                        <span class="skill-tag">React.js</span>
+                        <span class="skill-tag">Node.js</span>
+                        <span class="skill-tag">Express.js</span>
+                        <span class="skill-tag">Django</span>
+                        <span class="skill-tag">Flask</span>
+                    </div>
+                </div>
+                <div class="skill-category glass-panel">
+                    <h3><i class="fas fa-brain"></i> AI & Data Science</h3>
+                    <div class="skill-list">
+                        <span class="skill-tag">TensorFlow</span>
+                        <span class="skill-tag">Scikit-Learn</span>
+                        <span class="skill-tag">Pandas</span>
+                        <span class="skill-tag">NumPy</span>
+                        <span class="skill-tag">Matplotlib</span>
+                    </div>
+                </div>
+                <div class="skill-category glass-panel">
+                    <h3><i class="fas fa-database"></i> Databases</h3>
+                    <div class="skill-list">
+                        <span class="skill-tag">MySQL</span>
+                        <span class="skill-tag">SQLite</span>
+                    </div>
+                </div>
+                <div class="skill-category glass-panel">
+                    <h3><i class="fas fa-tools"></i> Tools</h3>
+                    <div class="skill-list">
+                        <span class="skill-tag">Git</span>
+                        <span class="skill-tag">Power BI</span>
+                        <span class="skill-tag">Postman</span>
+                        <span class="skill-tag">Jupyter Notebook</span>
+                        <span class="skill-tag">n8n</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="experience section-padding">
+            <h2 class="section-title reveal">Work <span>Experience</span></h2>
+            <div class="timeline reveal">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-panel">
+                        <h3>AI & Data Analytics Intern</h3>
+                        <h4>Edunet Foundation (AICTE-IBM SkillsBuild)</h4>
+                        <p>Developed predictive analytics models that improved accuracy by 15% and reduced processing time by 30%. Applied advanced data science techniques to solve real-world problems.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-panel">
+                        <h3>Python Developer Intern</h3>
+                        <h4>CODEC Technologies</h4>
+                        <p>Built robust backend REST APIs to automate workflows, processing over 50,000 records daily. Optimized database queries and backend logic for performance.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-panel">
+                        <h3>Web Developer Intern</h3>
+                        <h4>Youngbot Academy</h4>
+                        <p>Developed responsive web applications using React. Improved overall UI performance by 35% through code splitting and efficient state management.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects section-padding">
+            <h2 class="section-title reveal">Featured <span>Projects</span></h2>
+            
+            <div class="project-filters reveal">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="ai">AI & Data</button>
+                <button class="filter-btn" data-filter="web">Web Dev</button>
+                <button class="filter-btn" data-filter="automation">Automation</button>
+            </div>
+
+            <div class="project-grid reveal">
+                <!-- Project 1 -->
+                <div class="project-card glass-panel" data-category="ai web">
+                    <div class="project-img">
+                        <div class="img-placeholder">ClimateChain</div>
+                    </div>
+                    <div class="project-info">
+                        <h3>ClimateChain</h3>
+                        <p>Quantum-Secured Verifiable Climate Data Platform featuring Qiskit-based quantum encryption, AI drought prediction (89% accuracy), and environmental data verification.</p>
+                        <div class="tech-stack">
+                            <span>Next.js</span><span>Qiskit</span><span>TensorFlow</span><span>Python</span><span>Tailwind CSS</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="btn btn-sm"><i class="fab fa-github"></i> Code</a>
+                            <a href="#" class="btn btn-sm"><i class="fas fa-external-link-alt"></i> Live</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card glass-panel" data-category="ai automation">
+                    <div class="project-img">
+                        <div class="img-placeholder">AI Agent</div>
+                    </div>
+                    <div class="project-info">
+                        <h3>AI Agent Automation</h3>
+                        <p>Built using n8n with Groq Chat integration, featuring conversational memory and real-time web search capabilities using SerpAPI for automated task execution.</p>
+                        <div class="tech-stack">
+                            <span>n8n</span><span>Groq API</span><span>SerpAPI</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="btn btn-sm"><i class="fab fa-github"></i> Code</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card glass-panel" data-category="web">
+                    <div class="project-img">
+                        <div class="img-placeholder">Eatopia</div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Eatopia</h3>
+                        <p>Full Stack E-Commerce Application with product catalog, shopping cart, authentication system, and order management.</p>
+                        <div class="tech-stack">
+                            <span>React.js</span><span>Node.js</span><span>Express.js</span><span>MySQL</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="btn btn-sm"><i class="fab fa-github"></i> Code</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card glass-panel" data-category="ai">
+                    <div class="project-img">
+                        <div class="img-placeholder">HR Analytics</div>
+                    </div>
+                    <div class="project-info">
+                        <h3>HR Analytics Dashboard</h3>
+                        <p>Power BI dashboard for employee attrition analysis, workforce insights, and comprehensive KPI visualization.</p>
+                        <div class="tech-stack">
+                            <span>Power BI</span><span>Data Analytics</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="btn btn-sm"><i class="fas fa-chart-bar"></i> View Dashboard</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Achievements Section -->
+        <section id="achievements" class="achievements section-padding">
+            <h2 class="section-title reveal">Honors & <span>Achievements</span></h2>
+            <div class="achievement-grid reveal">
+                <div class="achievement-card glass-panel">
+                    <i class="fas fa-trophy award-icon"></i>
+                    <h3>Top 20</h3>
+                    <p>CitizenHack 2025</p>
+                </div>
+                <div class="achievement-card glass-panel">
+                    <i class="fas fa-medal award-icon"></i>
+                    <h3>5th Place</h3>
+                    <p>Amaravathi Quantum Valley Hackathon 2025</p>
+                </div>
+                <div class="achievement-card glass-panel">
+                    <i class="fas fa-shield-alt award-icon"></i>
+                    <h3>ISAC Certified</h3>
+                    <p>Cyber Crime Intervention Officer</p>
+                </div>
+                <div class="achievement-card glass-panel">
+                    <i class="fas fa-certificate award-icon"></i>
+                    <h3>Infosys Springboard</h3>
+                    <p>Front-End Web Developer Certification</p>
+                </div>
+                <div class="achievement-card glass-panel">
+                    <i class="fas fa-handshake award-icon"></i>
+                    <h3>Certification</h3>
+                    <p>Professional Ethics at Workplace</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Leadership Section -->
+        <section class="leadership section-padding reveal">
+            <h2 class="section-title">Leadership & <span>Community</span></h2>
+            <div class="grid-2">
+                <div class="leadership-card glass-panel">
+                    <div class="leadership-header">
+                        <i class="fas fa-users"></i>
+                        <h3>ACM Student Chapter</h3>
+                    </div>
+                    <h4>Deputy Secretary</h4>
+                    <p>Coordinated events and workshops for over 200+ students. Facilitated technical sessions and managed community outreach programs.</p>
+                </div>
+                <div class="leadership-card glass-panel">
+                    <div class="leadership-header">
+                        <i class="fas fa-laptop-code"></i>
+                        <h3>Dev Squad Club</h3>
+                    </div>
+                    <h4>Vice President & Technical Lead</h4>
+                    <p>Led development teams for internal projects. Mentored junior developers in web development and algorithmic problem solving.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- GitHub Stats Section -->
+        <section class="github-stats section-padding reveal">
+            <h2 class="section-title">GitHub <span>Activity</span></h2>
+            <div class="github-container">
+                <div class="github-widget glass-panel">
+                    <img src="https://github-readme-stats.vercel.app/api?username=VALLI-0114&show_icons=true&theme=radical&hide_border=true&bg_color=00000000" alt="GitHub Stats">
+                </div>
+                <div class="github-widget glass-panel">
+                    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=VALLI-0114&layout=compact&theme=radical&hide_border=true&bg_color=00000000" alt="Top Languages">
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section section-padding reveal">
+            <div class="contact-container">
+                <div class="contact-info glass-panel">
+                    <h2>Get in <span>Touch</span></h2>
+                    <p>Whether you want to discuss a project, an internship opportunity, or just say hi, my inbox is always open!</p>
+                    
+                    <div class="info-items">
+                        <div class="info-item">
+                            <div class="icon-box"><i class="fas fa-envelope"></i></div>
+                            <div>
+                                <h4>Email</h4>
+                                <p>pravallika@example.com</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="icon-box"><i class="fas fa-map-marker-alt"></i></div>
+                            <div>
+                                <h4>Location</h4>
+                                <p>JNTU-GV, India</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-social">
+                        <a href="https://linkedin.com/" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://github.com/VALLI-0114" target="_blank"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrapper glass-panel">
+                    <form id="contactForm" action="backend/save_message.php" method="POST">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" required placeholder=" ">
+                            <label for="name">Your Name</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" required placeholder=" ">
+                            <label for="email">Your Email</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="subject" name="subject" required placeholder=" ">
+                            <label for="subject">Subject</label>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" required placeholder=" " rows="5"></textarea>
+                            <label for="message">Message</label>
+                        </div>
+                        
+                        <!-- Notification Area -->
+                        <div id="form-message"></div>
+
+                        <button type="submit" class="btn btn-primary btn-submit">
+                            <span>Send Message</span> <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content glass-panel">
+            <div class="footer-social">
+                <a href="https://linkedin.com/" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://github.com/VALLI-0114" target="_blank"><i class="fab fa-github"></i></a>
+                <a href="https://leetcode.com/" target="_blank"><i class="fas fa-code"></i></a>
+            </div>
+            <p>Designed & Developed by Pravallika Kundum &copy; 2026</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#" class="back-to-top"><i class="fas fa-arrow-up"></i></a>
+
+    <!-- Scripts -->
+    <script src="js/script.js"></script>
+</body>
+</html>
